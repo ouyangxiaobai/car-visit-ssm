@@ -8,7 +8,7 @@
 
 用户从车源列表浏览车辆，进入详情后按角色权限使用定金入口。项目还包括车辆评估、报价、预约到店和收藏。下面是原版运行截图，公开库没有导入原车源或用户记录。
 
-![原版车源列表](docs/1.jpg)
+![首页新闻资讯卡片](docs/1.jpg)
 
 资讯适合浏览平台公告，论坛提供交流入口。这两个页面与订单分别存储。
 
@@ -54,3 +54,4 @@ INSERT INTO users(username,password,role) VALUES ('demo_admin','CHANGE_ME_FIRST'
 JDK 17 下 Maven 离线编译通过，共 127 个 Java 文件。Node.js 传值实验通过。未联调 MySQL、Tomcat、真实浏览器多标签或支付。移除了地图密钥及向原开发机目录复制上传文件的操作。旧版账号采用明文比较，请勿开放公网。
 
 自有代码按 [MIT](LICENSE) 授权。原作者注释和第三方声明保留，Layui、Element UI、TinyMCE、UEditor、My97DatePicker 等组件及素材遵从各自许可。
+
